@@ -1,0 +1,4 @@
+Gene: TP53
+Organism: Homo sapiens
+Function: Tumour suppressor
+Chromosome: 17
