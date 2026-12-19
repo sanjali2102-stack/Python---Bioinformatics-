@@ -1,0 +1,16 @@
+Treatment,Replicate,Viability
+Control,1,98
+Control,2,102
+Control,3,95
+Control,4,100
+Control,5,97
+Drug A,1,75
+Drug A,2,72
+Drug A,3,78
+Drug A,4,70
+Drug A,5,74
+Drug B,1,45
+Drug B,2,50
+Drug B,3,48
+Drug B,4,42
+Drug B,5,46
