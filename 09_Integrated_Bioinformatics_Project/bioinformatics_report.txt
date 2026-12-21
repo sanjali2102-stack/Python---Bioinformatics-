@@ -1,0 +1,12 @@
+INTEGRATED BIOINFORMATICS REPORT
+================================
+
+  Gene  Length  GC_Content
+Gene_1      42       50.00
+Gene_2      42       47.62
+Gene_3      42       47.62
+
+PAIRWISE ALIGNMENT
+Sequences: Gene_1 and Gene_2
+Alignment score: 81.0
+Sequence identity: 97.62%
